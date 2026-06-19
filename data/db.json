@@ -1,0 +1,355 @@
+{
+  "banners": [
+    {
+      "id": "banner-1",
+      "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600&auto=format&fit=crop",
+      "title": "Your Trusted Travel Partner in Dubai",
+      "subtitle": "International Visa Services, Flight Bookings, Hotel Reservations & Luxury Packages",
+      "active": true
+    },
+    {
+      "id": "banner-2",
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1600&auto=format&fit=crop",
+      "title": "Escape to Paradise - Maldives Holiday Packages",
+      "subtitle": "Discover luxury staycations, honeymoon retreats and customized island tours",
+      "active": true
+    },
+    {
+      "id": "banner-3",
+      "imageUrl": "https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?q=80&w=1600&auto=format&fit=crop",
+      "title": "Explore Historical Turkey & Cappadocia",
+      "subtitle": "Experience hot air ballooning, cave hotels and guided cultural journeys",
+      "active": true
+    }
+  ],
+  "destinations": [
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "price": "AED 499",
+      "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Experience the luxury, futuristic skyscrapers, and desert safari in the heart of UAE.",
+      "details": "Dubai offers a rich blend of cultural heritage and futuristic luxury. Key highlights include the Burj Khalifa, Dubai Mall, Desert Safari with dune bashing, and Marina Yacht cruises."
+    },
+    {
+      "id": "abu-dhabi",
+      "name": "Abu Dhabi",
+      "price": "AED 599",
+      "imageUrl": "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Discover the capital of UAE featuring the Sheikh Zayed Grand Mosque and Louvre Museum.",
+      "details": "Abu Dhabi features pristine beaches, world-class museums, and architectural marvels. Visit Ferrari World, Yas Island, and the beautiful Corniche beach."
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "price": "AED 2,499",
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Tropical paradise with overwater villas, crystal clear waters, and vibrant marine life.",
+      "details": "The Maldives is the ultimate romantic getaway. Packages include luxury overwater bungalow stays, sunset dolphin cruises, snorkeling tours, and private beach dinners."
+    },
+    {
+      "id": "thailand",
+      "name": "Thailand",
+      "price": "AED 1,299",
+      "imageUrl": "https://images.unsplash.com/photo-1528181304800-2f1702ad9f24?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Explore ornate temples, street food, beautiful beaches of Phuket and vibrant Bangkok.",
+      "details": "Thailand blends spiritual heritage with lively night markets and exotic beaches. Tour includes temples in Bangkok, island hopping in Phi Phi, and elephant sanctuaries."
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "price": "AED 1,899",
+      "imageUrl": "https://images.unsplash.com/photo-1525625293386-3fb85e03c140?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "A global financial hub offering Marina Bay Sands, Universal Studios and green parks.",
+      "details": "Singapore is a clean, green metropolis. Visit the futuristic Gardens by the Bay, Night Safari, Sentosa Island, and enjoy rich diverse local cuisines."
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia",
+      "price": "AED 1,199",
+      "imageUrl": "https://images.unsplash.com/photo-1596422846543-75c6fc18a523?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Visit the Petronas Towers in Kuala Lumpur and the lush rainforests of Borneo.",
+      "details": "Malaysia showcases modern cityscapes and pristine nature. Explore the Batu Caves, Genting Highlands, Langkawi beaches, and historical Penang street art."
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "price": "AED 1,699",
+      "imageUrl": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Breathtaking landscapes, Cappadocia balloon flights, and Istanbul's historic mosque bazaars.",
+      "details": "Turkey connects East and West. Discover the Blue Mosque and Hagia Sophia in Istanbul, soak in Pamukkale thermal baths, and ride hot air balloons in Cappadocia."
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "price": "AED 1,399",
+      "imageUrl": "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Caucasus mountains, ancient monasteries, sulfur baths, and cozy European streets of Tbilisi.",
+      "details": "Georgia is famous for warm hospitality, snowy Caucasus slopes, and ancient architecture. Includes tours of Tbilisi Old Town, Kazbegi peaks, and Sighnaghi city of love."
+    },
+    {
+      "id": "azerbaijan",
+      "name": "Azerbaijan",
+      "price": "AED 1,299",
+      "imageUrl": "https://images.unsplash.com/photo-1543872084-c7bd3822856f?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "The Land of Fire. Witness modern Flame Towers in Baku and ancient mud volcanoes.",
+      "details": "Azerbaijan is where historical UNESCO sites meet ultra-modern architecture. Visit Gobustan mud volcanoes, Ateshgah Fire Temple, and the scenic mountain resort of Gabala."
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "price": "AED 1,599",
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Lush rice terraces, spiritual temples, surf beaches, and holistic yoga retreats in Ubud.",
+      "details": "Bali is Indonesia's most scenic island. Explore Ubud's sacred monkey forest, Tanahlot sea temple, Nusa Penida island, and beautiful seaside beach clubs."
+    },
+    {
+      "id": "europe",
+      "name": "Europe",
+      "price": "AED 3,999",
+      "imageUrl": "https://images.unsplash.com/photo-1473951574080-01fe45ec8643?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Multi-country tours covering beautiful cities like Rome, Swiss Alps, Paris, and Amsterdam.",
+      "details": "European multi-city tour showcasing architectural wonders, scenic train rides through Switzerland, cruise along the Seine in Paris, and historical colosseum in Rome."
+    },
+    {
+      "id": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "price": "AED 1,499",
+      "imageUrl": "https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?q=80&w=800&auto=format&fit=crop",
+      "shortDescription": "Holy pilgrimages to Makkah and Madinah, and exploring the ancient wonders of AlUla.",
+      "details": "Saudi Arabia combines profound religious journeys with newly opened cultural heritage sites. Complete packages for Umrah with Ziyarah, and luxury tours of Riyadh and AlUla."
+    }
+  ],
+  "services": [
+    {
+      "id": "uae-visa",
+      "iconName": "FileText",
+      "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=600",
+      "title": "UAE Tourist Visa",
+      "description": "Fast and hassle-free processing for 14-day, 30-day, and 60-day Dubai tourist visas.",
+      "details": "We offer instant processing for UAE tourist visas for all eligible nationalities. Required documents are simple: Passport copy and passport-sized photo. Processing is completed within 24-48 business hours with standard and express options."
+    },
+    {
+      "id": "global-visa",
+      "iconName": "Globe",
+      "imageUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=600",
+      "title": "Global Visa Assistance",
+      "description": "Visa consultancy and documentation processing for Schengen, USA, UK, Canada, and more.",
+      "details": "Our visa consultants prepare documentation, book appointments, write cover letters, and review files to maximize Schengen, US, UK, and Canadian visa approvals."
+    },
+    {
+      "id": "flight-booking",
+      "iconName": "Plane",
+      "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=600",
+      "title": "Flight Ticket Booking",
+      "description": "Corporate fares, special discounts, and quick ticketing across all international airlines.",
+      "details": "Book domestic or international flights with exclusive discounted rates. We assist with bulk group reservations, date changes, web check-ins, and food preferences."
+    },
+    {
+      "id": "hotel-booking",
+      "iconName": "Hotel",
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=600",
+      "title": "Hotel Reservations",
+      "description": "Budget stays to ultra-luxury 5-star resort deals globally with free cancellations.",
+      "details": "We provide best-price guaranteed bookings at leading luxury chains, boutique properties, and cozy budget apartments worldwide, complete with complimentary breakfasts."
+    },
+    {
+      "id": "umrah-ziyarah",
+      "iconName": "Moon",
+      "imageUrl": "https://images.unsplash.com/photo-1564769625905-50e9ad63ee9f?q=80&w=600",
+      "title": "Umrah & Ziyarah Packages",
+      "description": "Customized spiritual journeys to Makkah and Madinah with hotels close to Haram.",
+      "details": "Perform your spiritual rites with comfort. Our Umrah packages include visa, direct flights, luxury hotel bookings in Makkah and Madinah, transport, and guided tours."
+    },
+    {
+      "id": "holiday-packages",
+      "iconName": "Map",
+      "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?q=80&w=600",
+      "title": "Holiday Packages",
+      "description": "Tailor-made honeymoon, family, and group tour itineraries to major tourist hubs.",
+      "details": "Experience hassle-free travel with pre-planned itineraries including accommodation, sightseeings, transfers, and a local tour guide."
+    },
+    {
+      "id": "desert-safari",
+      "iconName": "Compass",
+      "imageUrl": "https://images.unsplash.com/photo-1547886596-4301b64e9047?q=80&w=600",
+      "title": "Desert Safari Dubai",
+      "description": "Premium red dune desert adventures with BBQ dinners, Tanoura dance, and quad biking.",
+      "details": "Experience the traditional Arabian dunes. Includes 4x4 dune bashing, camel riding, sandboarding, falcon photography, BBQ dinner buffet, and live performances."
+    },
+    {
+      "id": "luxury-car-rental",
+      "iconName": "Car",
+      "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=600",
+      "title": "Luxury Car Rental",
+      "description": "Rent premium sportscars and executive chauffeur-driven luxury cars in Dubai.",
+      "details": "Drive elite cars like Lamborghini, Rolls Royce, or rent luxury multi-seater passenger vans with professional drivers for business meetings or family events."
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-1",
+      "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=800",
+      "title": "Dubai Visa Discount Offer",
+      "description": "Apply for UAE 30-day tourist visa starting at just AED 299. Quick 24 hours processing guaranteed.",
+      "expiryDate": "2026-09-30",
+      "buttonText": "Apply Now"
+    },
+    {
+      "id": "offer-2",
+      "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?q=80&w=800",
+      "title": "Maldives Honeymoon Special",
+      "description": "Get 20% off on 4 Days / 3 Nights Overwater Villa Packages with private pool and romantic beach dinner.",
+      "expiryDate": "2026-08-31",
+      "buttonText": "Book Package"
+    },
+    {
+      "id": "offer-3",
+      "imageUrl": "https://images.unsplash.com/photo-1564769625905-50e9ad63ee9f?q=80&w=800",
+      "title": "Eid Umrah Special Package",
+      "description": "Special group deals for Umrah during Eid holidays. Inclusive of flights, 5-star hotel, and Ziyarah tours.",
+      "expiryDate": "2026-07-15",
+      "buttonText": "Inquire Now"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "category": "Visa",
+      "question": "What documents are required to apply for a Dubai tourist visa?",
+      "answer": "You only need a high-quality colored scan of your passport's bio page (valid for at least 6 months) and a recent passport-sized photograph with a white background."
+    },
+    {
+      "id": "faq-2",
+      "category": "Visa",
+      "question": "How long does it take to process a global tourist visa?",
+      "answer": "Dubai visas take 1 to 2 business days. Schengen, UK, and US visas vary depending on embassy queues, typically ranging from 2 to 4 weeks after document submission."
+    },
+    {
+      "id": "faq-3",
+      "category": "Booking",
+      "question": "Can I make changes to my flight booking after tickets are issued?",
+      "answer": "Yes, tickets can be modified or rescheduled subject to airline policies, fare differences, and change fees. Contact our support team directly for fast rebooking."
+    },
+    {
+      "id": "faq-4",
+      "category": "Booking",
+      "question": "Are transfers and airport pick-ups included in holiday packages?",
+      "answer": "Yes, all our standard holiday and luxury tour packages include private or shared airport transfers, hotel check-in rides, and scheduled sightseeing transportation."
+    },
+    {
+      "id": "faq-5",
+      "category": "General",
+      "question": "Do you provide travel insurance policy assistance?",
+      "answer": "Yes, we issue worldwide travel insurance policies covering flight cancellations, medical emergencies, lost baggage, and visa requirements."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Sarah Ahmed",
+      "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150",
+      "rating": 5,
+      "review": "Magnum Travel team made our UAE tourist visas in less than 24 hours. The service was extremely professional, quick, and transparent. Highly recommended!",
+      "source": "Google Review"
+    },
+    {
+      "id": "test-2",
+      "name": "Rahul Verma",
+      "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150",
+      "rating": 5,
+      "review": "Booked our family trip to Maldives through Magnum. Every single detail from airport pickup, overwater villas to snorkeling guides was perfectly coordinated. 5-stars!",
+      "source": "TripAdvisor"
+    },
+    {
+      "id": "test-3",
+      "name": "Fatima Al Mansoori",
+      "photoUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150",
+      "rating": 5,
+      "review": "The best travel consultancy in Dubai. They managed our UK visa appointments and applications seamlessly. Professional and highly experienced team.",
+      "source": "Google Review"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "url": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=800",
+      "type": "image",
+      "title": "Burj Khalifa Lights"
+    },
+    {
+      "id": "gal-2",
+      "url": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=800",
+      "type": "image",
+      "title": "Maldives Overwater Resort"
+    },
+    {
+      "id": "gal-3",
+      "url": "https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?q=80&w=800",
+      "type": "image",
+      "title": "Cappadocia Hot Air Balloons"
+    },
+    {
+      "id": "gal-4",
+      "url": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=800",
+      "type": "image",
+      "title": "Blue Mosque Istanbul"
+    },
+    {
+      "id": "gal-5",
+      "url": "https://images.unsplash.com/photo-1547886596-4301b64e9047?q=80&w=800",
+      "type": "image",
+      "title": "Desert Dune Campfire"
+    },
+    {
+      "id": "gal-6",
+      "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800",
+      "type": "image",
+      "title": "Bali Rice Terrace Swing"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "Ultimate Guide to UAE Tourist Visa in 2026",
+      "slug": "ultimate-guide-uae-tourist-visa-2026",
+      "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=800",
+      "content": "Applying for a UAE Tourist Visa is straightforward if you know the exact regulations. In 2026, the UAE government offers 14-day, 30-day, and 60-day visa options. This guide outlines step-by-step document preparations, fees, express processing rules, and how to verify your visa application status online through official ICP platforms. Avoid typical visa pitfalls by working with trusted travel consultants in Dubai.",
+      "author": "Magnum Visa Experts",
+      "createdAt": "2026-06-15T08:00:00.000Z"
+    },
+    {
+      "id": "blog-2",
+      "title": "Top 10 Hidden Gems in Maldives You Must Visit",
+      "slug": "top-10-hidden-gems-maldives",
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=800",
+      "content": "Maldives is not just about expensive overwater bungalows. There are local inhabited islands like Maafushi, Fulidhoo, and Dhigurah that offer pristine sandbanks, Whale Shark snorkeling, and authentic Maldivian cultural life at a fraction of resort prices. Learn about budget beach travels, ferry schedules, and guest lodge recommendations in our ultimate Maldives travel guide.",
+      "author": "Holiday Planner",
+      "createdAt": "2026-06-10T10:30:00.000Z"
+    },
+    {
+      "id": "blog-3",
+      "title": "Umrah Travel Checklist: Everything You Need to Know",
+      "slug": "umrah-travel-checklist",
+      "imageUrl": "https://images.unsplash.com/photo-1564769625905-50e9ad63ee9f?q=80&w=800",
+      "content": "Performing Umrah is a highly spiritual journey. To ensure a smooth trip, it is critical to carry the right documentation, download apps like Nusuk, pack Ihram garments, and pre-book hotels in proximity to Masjid al-Haram in Makkah. This guide covers flight baggage rules, transport transfers between Madinah and Makkah, and tips for elderly travelers.",
+      "author": "Umrah Coordinator",
+      "createdAt": "2026-06-05T14:20:00.000Z"
+    }
+  ],
+  "leads": [],
+  "users": [
+    {
+      "id": "user-1",
+      "username": "admin",
+      "passwordHash": "$2b$10$ExN8T6DYYAd97asy4UKO9uwnrqAkjbvz9.XZUyHYjkP92LXv45.C.",
+      "role": "Admin"
+    },
+    {
+      "id": "user-2",
+      "username": "editor",
+      "passwordHash": "$2b$10$ExN8T6DYYAd97asy4UKO9uwnrqAkjbvz9.XZUyHYjkP92LXv45.C.",
+      "role": "Editor"
+    }
+  ]
+}
